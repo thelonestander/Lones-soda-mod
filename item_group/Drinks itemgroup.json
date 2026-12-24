@@ -113,8 +113,20 @@
     [ "sierra_mist_undercover_orange_diet", 30 ],
     [ "sierra_mist_ruby_splash", 30 ],
     [ "sierra_mist_ruby_splash_diet", 30 ],
-    [ "sierra_mist_strawberry_kiwi", 30 ]
-
+    [ "sierra_mist_strawberry_kiwi", 30 ],
+	[ "wong_lo_kat_original", 30 ],
+    [ "wong_lo_kat_classic", 30 ],
+    [ "wong_lo_kat_zero", 30 ],
+    [ "wong_lo_kat_sparkling", 30 ],
+    [ "wong_lo_kat_jasmine", 30 ],
+    [ "wong_lo_kat_rose", 30 ],
+    [ "wong_lo_kat_camellia", 30 ],
+    [ "wong_lo_kat_freesia", 30 ],
+    [ "wong_lo_kat_pomelo_pine", 30 ],
+    [ "wong_lo_kat_green_grape", 30 ],
+    [ "wong_lo_kat_durian", 30 ],
+    [ "wong_lo_kat_houttuynia", 30 ],
+    [ "wong_lo_kat_sichuan_pepper", 30 ]
   ]
 }
 ]
